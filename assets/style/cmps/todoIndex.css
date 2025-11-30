@@ -1,0 +1,9 @@
+.todo-index .sort-container {
+    margin-block-end: 20px;
+}
+
+.todo-index .loading,
+p {
+    padding: 10px;
+    margin-top: 10px;
+}
